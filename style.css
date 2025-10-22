@@ -1,0 +1,292 @@
+/* --- GLOBAL STYLES & RESET --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f9;
+}
+
+.container {
+    width: 85%; /* Slightly less than 90% for desktop */
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+a {
+    text-decoration: none;
+    color: #007bff; /* Primary Brand Color */
+}
+
+section {
+    padding: 60px 0;
+}
+
+/* --- HEADER / NAVIGATION --- */
+header {
+    background: #ffffff;
+    color: #333;
+    padding: 10px 0;
+    border-bottom: 3px solid #007bff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+}
+
+header nav ul li a {
+    color: #333;
+    padding: 5px 15px;
+    display: block;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+    color: #0056b3;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    background: #e9ecef;
+    text-align: center;
+    color: #333;
+    padding: 80px 0;
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+    gap: 40px;
+}
+
+.hero-content h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #007bff;
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+.profile-photo { /* New class for the image */
+    max-width: 250px; /* Adjust size as needed */
+    height: 250px; /* Make height equal to width for perfect circle */
+    object-fit: cover; /* Ensures image covers the area without distortion */
+    border-radius: 50%; /* Makes the image circular */
+    border: 5px solid #007bff; /* Optional: adds a border around the image */
+    box-shadow: 0 0 15px rgba(0,0,0,0.2); /* Optional: adds a subtle shadow */
+}
+
+/* --- ABOUT ME & CONTACT SECTIONS --- */
+.about, .contact {
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+.about h2, .contact h2 {
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+/* --- PROJECTS SECTION --- */
+.projects {
+    background: #f4f4f9;
+    text-align: center;
+}
+
+.projects h2 {
+    color: #007bff;
+    margin-bottom: 30px;
+}
+
+.project-card {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #007bff;
+    border-radius: 5px;
+    text-align: left;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.project-card h3 {
+    margin-bottom: 10px;
+}
+
+.project-links a {
+    margin-right: 15px;
+    font-size: 0.9em;
+}
+
+.link-btn {
+    display: inline-block;
+    padding: 5px 10px;
+    border: 1px solid #007bff;
+    border-radius: 3px;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.link-btn:hover {
+    background: #007bff;
+    color: #fff;
+}
+
+/* --- SKILLS SECTION --- */
+.skills {
+    background: #fff;
+    text-align: center;
+}
+
+.skills h2 {
+    color: #007bff;
+    margin-bottom: 30px;
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.skill-tag {
+    background: #007bff;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* --- CONTACT LINKS --- */
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.social-link {
+    font-size: 1.1em;
+    padding: 10px 15px;
+    border: 2px solid #007bff;
+    border-radius: 5px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.social-link:hover {
+    background: #007bff;
+    color: #fff;
+}
+
+/* --- FOOTER --- */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+}
+
+/* --- RESPONSIVENESS (Mobile/Tablet Styles) --- */
+@media (max-width: 768px) {
+    
+    .container {
+        width: 95%; /* Use more width on smaller screens */
+    }
+
+    /* Header adjustments for smaller screens */
+    header .container {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px 0;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    header nav ul li a {
+        padding: 5px 0;
+    }
+
+    /* Hero section stack */
+    .hero .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero-content {
+        order: 2; /* Content after image on mobile */
+    }
+    
+    .hero-image {
+        order: 1; /* Image first on mobile */
+        margin-bottom: 20px;
+    }
+    
+    .profile-photo { /* Adjust for mobile */
+        max-width: 180px; /* Smaller image on mobile */
+        height: 180px;
+    }
+
+    .hero-content h2 {
+        font-size: 2em;
+    }
+    
+    /* Project cards stay stacked (default) */
+    
+    /* Skills grid is already responsive, but we can center it */
+    .skills-grid {
+        justify-content: center;
+    }
+    
+    .contact-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .social-link {
+        margin: auto;
+    }
+}
